@@ -12,7 +12,7 @@ export interface InstallOptions {
 }
 
 const REPO_RAW = 'https://raw.githubusercontent.com/kingsancs/3x-ui/main/install.sh';
-const IMAGE = 'ghcr.io/mhsanaei/3x-ui:latest';
+const IMAGE = 'ghcr.io/kingsancs/3x-ui:latest';
 
 function isLatest(version: string): boolean {
   const v = version.trim().toLowerCase();
